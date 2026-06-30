@@ -1,0 +1,279 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA1000000001 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000000001 /* App.swift */; };
+		AA1000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000000002 /* ContentView.swift */; };
+		AA1000000003 /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000000003 /* ViewModel.swift */; };
+		AA1000000010 /* wechat_cover.py in Resources */ = {isa = PBXBuildFile; fileRef = BB1000000010 /* wechat_cover.py */; };
+		AA1000000011 /* run.sh in Resources */ = {isa = PBXBuildFile; fileRef = BB1000000011 /* run.sh */; };
+		AA1000000012 /* run.bat in Resources */ = {isa = PBXBuildFile; fileRef = BB1000000012 /* run.bat */; };
+		AA1000000013 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = BB1000000013 /* README.md */; };
+		AA1000000014 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = BB1000000014 /* .gitignore */; };
+		AA1000000015 /* memory.md in Resources */ = {isa = PBXBuildFile; fileRef = BB1000000015 /* memory.md */; };
+		AA1000000016 /* AGENTS.md in Resources */ = {isa = PBXBuildFile; fileRef = BB1000000016 /* AGENTS.md */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		CC1000000001 /* 公众号封面抓取.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "公众号封面抓取.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB1000000001 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		BB1000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB1000000003 /* ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
+		BB1000000010 /* wechat_cover.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = wechat_cover.py; sourceTree = "<group>"; };
+		BB1000000011 /* run.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = run.sh; sourceTree = "<group>"; };
+		BB1000000012 /* run.bat */ = {isa = PBXFileReference; lastKnownFileType = text; path = run.bat; sourceTree = "<group>"; };
+		BB1000000013 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		BB1000000014 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+		BB1000000015 /* memory.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = memory.md; sourceTree = "<group>"; };
+		BB1000000016 /* AGENTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AGENTS.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		DD1000000001 /* = */ = {
+			isa = PBXGroup;
+			children = (
+				DD1000000002 /* Sources */,
+				DD1000000003 /* Resources */,
+				DD1000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DD1000000002 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000000001 /* App.swift */,
+				BB1000000002 /* ContentView.swift */,
+				BB1000000003 /* ViewModel.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		DD1000000003 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000000010 /* wechat_cover.py */,
+				BB1000000011 /* run.sh */,
+				BB1000000012 /* run.bat */,
+				BB1000000013 /* README.md */,
+				BB1000000014 /* .gitignore */,
+				BB1000000015 /* memory.md */,
+				BB1000000016 /* AGENTS.md */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		DD1000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CC1000000001 /* 公众号封面抓取.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE1000000001 /* 公众号封面抓取 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF1000000002 /* Build configuration list for PBXNativeTarget "公众号封面抓取" */;
+			buildPhases = (
+				EE1000000002 /* Sources */,
+				EE1000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "公众号封面抓取";
+			productName = "公众号封面抓取";
+			productReference = CC1000000001 /* 公众号封面抓取.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DD1000000005 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					EE1000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = FF1000000001 /* Build configuration list for PBXProject */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = DD1000000001;
+			productRefGroup = DD1000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE1000000001 /* 公众号封面抓取 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE1000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000000010 /* wechat_cover.py in Resources */,
+				AA1000000011 /* run.sh in Resources */,
+				AA1000000012 /* run.bat in Resources */,
+				AA1000000013 /* README.md in Resources */,
+				AA1000000014 /* .gitignore in Resources */,
+				AA1000000015 /* memory.md in Resources */,
+				AA1000000016 /* AGENTS.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EE1000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000000001 /* App.swift in Sources */,
+				AA1000000002 /* ContentView.swift in Sources */,
+				AA1000000003 /* ViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		GG1000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		GG1000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		GG1000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic; CODE_SIGN_IDENTITY = ""; CODE_SIGNING_REQUIRED = NO; CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainNibFile = "";
+				INFOPLIST_KEY_NSPrincipalClass = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wechatcover.extractor;
+				PRODUCT_NAME = "公众号封面抓取";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		GG1000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic; CODE_SIGN_IDENTITY = ""; CODE_SIGNING_REQUIRED = NO; CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainNibFile = "";
+				INFOPLIST_KEY_NSPrincipalClass = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wechatcover.extractor;
+				PRODUCT_NAME = "公众号封面抓取";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF1000000001 /* Build configuration list for PBXProject */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				GG1000000001 /* Debug */,
+				GG1000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF1000000002 /* Build configuration list for PBXNativeTarget "公众号封面抓取" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				GG1000000003 /* Debug */,
+				GG1000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DD1000000005 /* Project object */;
+}

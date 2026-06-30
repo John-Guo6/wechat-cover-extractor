@@ -68,3 +68,4 @@ https://github.com/John-Guo6/wechat-cover-extractor
 | 2026-06-23 | wechat-cover-extractor | 添加自定义输出目录参数 |
 | 2026-06-24 | wechat-cover-extractor | 切换 requests+windows 兼容，添加 run.bat |
 | 2026-06-28 | memory-recorder | 初始化 Git 仓库，上传 GitHub，创建 README + memory.md |
+| 2026-06-29 | memory-recorder, error-recorder | 上下文压缩触发；创建 AGENTS.md 记录3个错误（cp950编码/token泄露/bash语法）；补充代理规则 |
